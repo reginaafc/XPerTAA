@@ -1,0 +1,156 @@
+{
+    "nav": {
+      "technology": "Tecnología",
+      "delivery": "Sistema de Entrega",
+      "safety": "Indicaciones y Seguridad",
+      "configurations": "Configuraciones",
+      "resources": "Recursos",
+      "quote": "Contacto"
+    },
+    "home": {
+      "title": "Sistema Endovascular Torácico",
+      "subtitle": "Endoprótesis torácica con tecnología de fijación externa uniforme y un sistema de entrega optimizado para anatomías tortuosas.",
+      "explore": "Ver tecnología",
+      "demo": "Solicitar información",
+      "download": "Descargar Brochure (PDF)",
+      "feature1": "Dos marcadores radiopacos para posicionamiento preciso.",
+      "feature2": "Diseño sin suturas que ayuda a reducir el riesgo de ruptura del material",
+      "feature3": "Cuerpo en ePTFE laminado: bajo perfil y alta resistencia.",
+      "feature4": "Disponible en sistemas precargados y en cartucho."
+    },
+    "technology": {
+      "title": "Tecnología y Beneficios",
+      "intro": "XPerTAA™ integra un cuerpo de ePTFE laminado y fijación externa uniforme que se adapta al arco aórtico, manteniendo un posicionamiento seguro y preservando el flujo a vasos nativos. El diseño sin suturas minimiza el riesgo de ruptura y desgarre del material.",
+      "markerTitle": "Marcadores Radiopacos",
+      "markerText": "Permiten la visualización y colocación precisa durante el procedimiento.",
+      "fixationTitle": "Fijación Externa Uniforme",
+      "fixationText": "Facilita la adaptación al arco torácico y ayuda a mantener la estabilidad del injerto una vez liberado.",
+      "bodyTitle": "Cuerpo de ePTFE Laminado",
+      "bodyText": "Bajo perfil con alta resistencia mecánica y barrera impermeable.",
+      "suturelessTitle": "Diseño sin Suturas",
+      "suturelessText": "Reduce el potencial de ruptura de sutura y el riesgo de desgarre del material.",
+      "flexibilityTitle": "Flexibilidad para Anatomías Anguladas",
+      "flexibilityText": "La construcción del injerto permite uso en anatomías anguladas, con menor riesgo de acodamiento o constricción luminal.",
+      "componentsTitle": "Componentes",
+      "1":"Compatibilidad con extensores",
+      "2":"Opción de manguito (cuff)",
+      "3":"Diámetros 32–42 mm",
+      "4":"Longitudes 7–20 cm",
+      "c1":"Cuerpo principal",
+      "c2":"Cuerpo principal con fijación externa",
+      "c3":"Extensor (accesorio)",
+      "c4":"Manguito/Cuff (accesorio)",
+      "cText": "Disponible en sistemas de entrega precargados y cartucho."
+    },
+    "delivery": {
+      "title": "Sistema de Entrega",
+      "hydrophilicTitle": "Recubrimiento Hidrofílico",
+      "hydrophilicText": "Facilita la navegación en anatomías estrechas y tortuosas al reducir la fricción.",
+      "handleTitle": "Mango Ergonómico Antideslizante (P-Grip)",
+      "handleText": "Sistema de válvula innovador diseñado para mejorar la hemostasia.",
+      "flexiTipTitle": "FlexiTip Radiopaco y Atraumático",
+      "flexiTipText": "Ayuda a guiar y posicionar con seguridad.",
+      "repositionTitle": "Reposicionamiento Durante la Liberación",
+      "repositionText": "El diseño de fijación externa permite apertura parcial y ajuste antes de la liberación final.",
+      "repositionSteps1":"Desplegar hasta exponer parcialmente los ápex por encima de la posición deseada.",
+      "repositionSteps2":"Ajustar distalmente hasta la posición final.",
+      "repositionSteps3":"Completar la liberación."
+    },
+    "safety": {
+      "title": "Indicaciones y Seguridad",
+      "indicationsTitle": "Indicaciones Sugeridas",
+      "indications1":"Tratamiento endovascular de patologías de aorta torácica (p. ej., aneurismas, disecciones)",
+      "indications2":"Uso por médicos con entrenamiento en TEVAR.",
+      "warningsTitle": "Advertencias y Precauciones",
+      "warningsList1": "Consulte el IFU para información completa de seguridad, compatibilidades y técnica del procedimiento.",
+      "warningsList2": "La selección del tamaño se basa en el diámetro del vaso y la planificación preoperatoria por imagen.",
+      "warningsList3": "La disponibilidad de tamaños y configuraciones puede variar según el mercado."
+      
+    },
+    "config": {
+      "title": "Configuraciones y Tamaños",
+      "description": "Diámetros disponibles 32–42 mm con longitudes típicas de 7, 10, 14 y 20 cm. Opciones precargadas y en cartucho. El cartucho permite implantar cuffs y extensores con el mismo sistema de entrega.",
+      "download": "Ficha Técnica Completa (PDF)",
+      "table": {
+          "product": "Producto",
+          "graft": "Ø Prótesis (mm)",
+          "length": "Longitud (cm)",
+          "delivery": "Ø Entrega (Fr)",
+          "deliveryLength": "Longitud Entrega (cm)",
+          "availability": "Disponibilidad",
+          "row1": {
+              "product": "Cuerpo principal (precargado)",
+              "availability": "Precargado"
+          },
+          "row2": {
+              "product": "Cuerpo + fijación externa (precargado)",
+              "availability": "Precargado"
+          },
+          "row3": {
+              "product": "Extensor (precargado/cartucho)",
+              "availability": "Precargado / Cartucho"
+          },
+          "row4": {
+              "product": "Cuff (precargado/cartucho)",
+              "availability": "Precargado / Cartucho"
+          },
+          "row5": {
+              "product": "Tracker tortuoso",
+              "availability": "Sistema de entrega"
+          },
+          "disclaimer": "* Confirme la disponibilidad por mercado y consulte la lista completa de códigos de producto en el IFU/folleto."
+      },
+      "compatibilityTitle": "Compatibilidad y Accesorios",
+      "compatibilityList1": "Componentes compatibles con el sistema de entrega original al usar el cartucho.",
+      "compatibilityList2": "Opcionales: Extensores y cuffs para optimizar el sellado.",
+      "sizeTitle": "Selección de Tamaño",
+      "sizeText": "Basado en imágenes (AngioTC) y la estrategia clínica del operador. Incluya la guía de sobredimensionamiento según la práctica aprobada."
+  },
+  "resources": {
+    "title": "Recursos",
+    "ifu": {
+        "title": "IFU / Manual de Uso",
+        "text": "Técnica completa de implantación, compatibilidades y advertencias.",
+        "button": "Solicitar"
+    },
+    "brochure": {
+        "title": "Brochure del producto",
+        "text": "Descarga de una visión general de características y especificaciones.",
+        "button": "Descargar"
+    },
+    "training": {
+        "title": "Capacitación TEVAR",
+        "text": "Sesiones para equipos quirúrgicos y distribuidores.",
+        "button": "Agendar"
+    },
+    "faq": {
+        "title": "Preguntas Frecuentes (Ejemplos)",
+        "q1": "¿Cómo se reposiciona durante la liberación?",
+        "a1": "Utilice el mecanismo de liberación incremental y la fijación externa para ajustar antes de la liberación final (ver técnica).",
+        "q2": "¿Qué longitudes están disponibles?",
+        "a2": "7, 10, 14 y 20 cm dependiendo de la configuración. Consulte la tabla de especificaciones o contacte a su representante.",
+        "q3": "Compatibilidad de guías y vainas?",
+        "a3": "Completar con las compatibilidades del IFU."
+    }
+},
+"quote": {
+  "title": "Solicitar Cotización o Demostración",
+  "intro": "Complete el formulario; un especialista le contactará para asistirle con la selección de tamaño y disponibilidad local.",
+  "bullet1": "Tiempo estimado de respuesta: 24–48 horas hábiles.",
+  "bullet2": "Atención a hospitales, especialistas y distribuidores.",
+  "form": {
+      "name": "Nombre completo*",
+      "email": "Email*",
+      "phone": "Teléfono*",
+      "institution": "Institución / Empresa",
+      "diameter": "Diámetro (mm)*",
+      "length": "Longitud (cm)*",
+      "message": "Mensaje",
+      "select": "Selecciona",
+      "placeholderMessage": "Cuéntenos sobre el caso / requerimientos",
+      "button": "Enviar solicitud",
+      "disclaimer": "Al enviar, acepta ser contactado por un representante autorizado."
+  }
+}
+  }
+  

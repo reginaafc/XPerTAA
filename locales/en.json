@@ -1,0 +1,158 @@
+{
+    "nav": {
+      "technology": "Technology",
+      "delivery": "Delivery System",
+      "safety": "Indications & Safety",
+      "configurations": "Configurations",
+      "resources": "Resources",
+      "quote": "Quote"
+    },
+    "home": {
+      "title": "Thoracic Endovascular System",
+      "subtitle": "Thoracic stent graft with uniform external fixation and an optimized delivery system for tortuous anatomies.",
+      "explore": "Explore Technology",
+      "demo": "Request Information",
+      "download": "Download Brochure (PDF)",
+      "feature1": "Two radiopaque markers for precise positioning.",
+      "feature2": "Sutureless design helps reduce risk of material rupture.",
+      "feature3": "Laminated ePTFE body: low profile and high durability.",
+      "feature4": "Available in pre-loaded and cartridge systems."
+    },
+    "technology": {
+      "title": "Technology & Benefits",
+      "intro": "XPerTAA™ integrates a laminated ePTFE body and uniform external fixation that conforms to the aortic arch, maintaining secure positioning while preserving native vessel flow. The sutureless design minimizes rupture and material tear risk.",
+      "markerTitle": "Radiopaque Markers",
+      "markerText": "Enable visualization and precise placement during the procedure.",
+      "fixationTitle": "Uniform External Fixation",
+      "fixationText": "Facilitates adaptation to the thoracic arch and helps maintain graft stability after release.",
+      "bodyTitle": "Laminated ePTFE Body",
+      "bodyText": "Low profile with high mechanical strength and an impervious barrier.",
+      "suturelessTitle": "Sutureless Design",
+      "suturelessText": "Reduces the potential for suture breakage and material tearing.",
+      "flexibilityTitle": "Flexibility for Angulated Anatomy",
+      "flexibilityText": "Supports use in angulated anatomies with lower risk of kinking or constriction.",
+      "componentsTitle": "Components",
+      "1":"Extender compatible",
+      "2":"Cuff option",
+      "3":"Diameters 32–42 mm",
+      "4":"Lengths 7–20 cm",
+      "c1":"Main body",
+      "c2":"Main body with external fixation",
+      "c3":"Extender (accessory)",
+      "c4":"Cuff (accessory)",
+      "cText": "Available as pre-loaded and cartridge delivery systems."
+    },
+    "delivery": {
+      "title": "Delivery System",
+      "hydrophilicTitle": "Hydrophilic Coating",
+      "hydrophilicText": "Facilitates navigation in tight and tortuous anatomies by reducing friction.",
+      "handleTitle": "Ergonomic Anti-slip Handle (P-Grip)",
+      "handleText": "Innovative valve system designed to enhance hemostasis.",
+      "flexiTipTitle": "Radiopaque, Atraumatic FlexiTip",
+      "flexiTipText": "Aids safe guidance and positioning.",
+      "repositionTitle": "Repositioning During Deployment",
+      "repositionText": "The external fixation design allows partial opening and adjustment before final release.",
+      "repositionSteps1":"Deploy until apices are partially exposed above the intended position.",
+      "repositionSteps2":"Adjust distally to final position.",
+      "repositionSteps3":"Complete release."
+    },
+    "safety": {
+      "title": "Indications & Safety",
+      "indicationsTitle": "Suggested Indications",
+      "indications1":"For endovascular treatment of thoracic aortic pathologies (e.g., aneurysms, dissections) per approved indication.",
+      "indications2":"Use by physicians trained in TEVAR.",
+      "warningsTitle": "Warnings & Precautions",
+      "warningsList1": "Always consult IFU for full safety information, compatibilities, and procedural technique.",
+      "warningsList2": "Size selection based on vessel diameter and preoperative imaging planning.",
+      "warningsList3": "Availability of sizes and configurations may vary by market."
+      
+    },
+    "config": {
+      "title": "Configurations & Sizes",
+      "description": "Available diameters 32–42 mm with typical lengths 7, 10, 14, and 20 cm. Pre-loaded and cartridge options. The cartridge option enables implanting cuffs and extenders with the same delivery system.",
+      "download": "Full Technical Sheet (PDF)",
+      "table": {
+        "product": "Product",
+        "graft": "Graft Ø (mm)",
+        "length": "Length (cm)",
+        "delivery": "Delivery Ø (Fr)",
+        "deliveryLength": "Delivery Length (cm)",
+        "availability": "Availability",
+        "row1": {
+          "product": "Main body (pre-loaded)",
+          "availability": "Pre-loaded"
+        },
+        "row2": {
+          "product": "Main body + external fixation (pre-loaded)",
+          "availability": "Pre-loaded"
+        },
+        "row3": {
+          "product": "Extender (pre-loaded/cartridge)",
+          "availability": "Pre-loaded / Cartridge"
+        },
+        "row4": {
+          "product": "Cuff (pre-loaded/cartridge)",
+          "availability": "Pre-loaded / Cartridge"
+        },
+        "row5": {
+          "product": "Tortuous tracker",
+          "availability": "Delivery system"
+        },
+        "disclaimer": "* Confirm availability by market and consult the complete product code list in the IFU/brochure."
+        },
+        "compatibilityTitle": "Compatibility & Accessories",
+        "compatibilityList1":"Components compatible with original delivery system when using the cartridge.",
+        "compatibilityList2":"Optional extenders and cuffs to optimize sealing.",
+        "sizeTitle": "Size Selection",
+        "sizeText": "Based on imaging (CTA) and operator clinical strategy. Add oversizing guidance per approved practice."
+    },
+    "resources": {
+      "title": "Resources",
+      "ifu": {
+        "title": "IFU / Instructions for Use",
+        "text": "Complete implant technique, compatibilities, and warnings.",
+        "button": "Request"
+      },
+      "brochure": {
+        "title": "Product Brochure",
+        "button": "Download"
+      },
+      "training": {
+        "title": "TEVAR Training",
+        "text": "Sessions for surgical teams and distributors.",
+        "button": "Schedule"
+      },
+      "faq": {
+        "title": "FAQ (examples to complete)",
+        "q1": "How do I reposition during deployment?",
+        "a1": "Use the incremental release mechanism and external fixation to adjust before the final release (see technique).",
+        "q2": "What lengths are available?",
+        "a2": "7, 10, 14, and 20 cm depending on configuration. See the specifications table or contact your representative.",
+        "q3": "Guidewire and sheath compatibility?",
+        "a3": "Complete with IFU compatibilities."
+      }
+    },
+    
+    "quote": {
+      "title": "Request a Quote or Demo",
+      "intro": "Fill out the form; a specialist will contact you to assist with size selection and local availability.",
+      "bullet1": "Estimated response time: 24–48 business hours.",
+      "bullet2": "Support for hospitals, specialists, and distributors.",
+      "form": {
+        "name": "Full Name*",
+        "email": "Email*",
+        "phone": "Phone*",
+        "institution": "Institution / Company",
+        "diameter": "Diameter (mm)*",
+        "length": "Length (cm)*",
+        "message": "Message",
+        "placeholderMessage": "Tell us about the case / requirements",
+        "button": "Send Request",
+        "select": "Select",
+        "disclaimer": "By submitting, you agree to be contacted by an authorized representative.",
+        "statusSuccess": "Your request has been sent successfully. We will contact you shortly.",
+        "statusError": "Please fill in all required fields (marked with *)."
+      }
+    }
+}
+  
