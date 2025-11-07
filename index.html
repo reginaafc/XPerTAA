@@ -31,47 +31,61 @@
         <!-- Desktop Menu -->
         <ul
           id="menu-desktop"
-          class="hidden lg:flex items-center space-x-6 text-sm font-medium text-gray-700"
+          class="hidden lg:flex items-center space-x-4 text-sm font-medium text-gray-700"
         >
-          <li>
+          <li class="flex items-center justify-center">
             <a
               data-i18n="nav.technology"
               href="#technology"
-              class="hover:text-blue-600"
+              class="hover:text-blue-600 px-2 py-1"
               >Technology</a
             >
           </li>
-          <li>
+
+          <li class="flex items-center justify-center max-w-[85px] text-center">
             <a
               data-i18n="nav.delivery"
               href="#delivery"
-              class="hover:text-blue-600"
+              class="hover:text-blue-600 leading-tight block px-2 py-1"
               >Delivery System</a
             >
           </li>
-          <li>
-            <a data-i18n="nav.safety" href="#safety" class="hover:text-blue-600"
+
+          <li
+            class="flex items-center justify-center max-w-[100px] text-center"
+          >
+            <a
+              data-i18n="nav.safety"
+              href="#safety"
+              class="hover:text-blue-600 leading-tight block px-2 py-1"
               >Indications & Safety</a
             >
           </li>
-          <li>
+
+          <li
+            class="flex items-center justify-center max-w-[100px] text-center"
+          >
             <a
               data-i18n="nav.configurations"
               href="#configurations"
-              class="hover:text-blue-600"
+              class="hover:text-blue-600 leading-tight block px-2 py-1"
               >Configurations</a
             >
           </li>
-          <li>
+
+          <li class="flex items-center justify-center">
             <a
               data-i18n="nav.resources"
               href="#resources"
-              class="hover:text-blue-600"
+              class="hover:text-blue-600 px-2 py-1"
               >Resources</a
             >
           </li>
-          <li>
-            <a data-i18n="nav.quote" href="#quote" class="hover:text-blue-600"
+          <li class="flex items-center justify-center">
+            <a
+              data-i18n="nav.quote"
+              href="#quote"
+              class="hover:text-blue-600 px-2 py-1"
               >Quote</a
             >
           </li>
@@ -952,9 +966,11 @@
           </ul>
         </div>
 
-        <!-- Right Form -->
+        <!-- Right Form CAMBIAR CORREO!!!!!-->
         <form
-          id="quote-form" method="POST"
+          id="quote-form"
+          method="POST"
+          action="https://formsubmit.co/0f1f54c8022e2dc6d91d6febc8898dcd" 
           class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm space-y-5"
         >
           <div>
@@ -1007,12 +1023,11 @@
             <label
               class="block text-sm font-semibold mb-1"
               data-i18n="quote.form.institution"
-              >Institución *</label
+              >Institución</label
             >
             <input
               type="text"
               name="institucion"
-              required
               data-i18n-placeholder="quote.form.institution"
               class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-blue-500"
             />
@@ -1030,7 +1045,14 @@
                 required
                 class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-blue-500"
               >
-                <option value="" disabled selected data-i18n="quote.form.select" >Selecciona</option>
+                <option
+                  value=""
+                  disabled
+                  selected
+                  data-i18n="quote.form.select"
+                >
+                  Selecciona
+                </option>
                 <option>32</option>
                 <option>34</option>
                 <option>36</option>
@@ -1048,7 +1070,14 @@
                 required
                 class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-blue-500"
               >
-                <option value="" disabled selected data-i18n="quote.form.select">Selecciona</option>
+                <option
+                  value=""
+                  disabled
+                  selected
+                  data-i18n="quote.form.select"
+                >
+                  Selecciona
+                </option>
                 <option>7</option>
                 <option>10</option>
                 <option>14</option>
@@ -1061,36 +1090,33 @@
             <label
               class="block text-sm font-semibold mb-1"
               data-i18n="quote.form.message"
-              >Mensaje *</label
+              >Mensaje</label
             >
             <textarea
               name="mensaje"
-              required
               data-i18n-placeholder="quote.form.placeholderMessage"
               rows="3"
               class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-blue-500"
             ></textarea>
           </div>
-
-            <div
-              id="form-status-message"
-              class="text-sm font-medium text-center py-2 rounded-lg"
-              style="display: none"
-            ></div>
-            <button
-              type="submit"
-              id="submit-button"
-              class="w-full bg-gray-900 text-white font-semibold py-3 rounded-xl hover:bg-gray-800 transition"
-              data-i18n="quote.form.button"
-            >
-              Enviar Cotización
-            </button>
-            <p
+          <input type="hidden" name="_captcha" value="false" />
+          <input
+            type="hidden"
+            name="_subject"
+            value="Nueva Cotización desde Web XperTAA"
+          />
+          <button
+            type="submit"
+            id="submit-button"
+            class="w-full bg-gray-900 text-white font-semibold py-3 rounded-xl hover:bg-gray-800 transition"
+            data-i18n="quote.form.button"
+          >
+            Enviar Cotización
+          </button>
+          <p
             class="text-xs text-gray-500 text-center mt-2"
             data-i18n="quote.form.disclaimer"
           ></p>
-          </div>
-
         </form>
       </div>
     </section>
